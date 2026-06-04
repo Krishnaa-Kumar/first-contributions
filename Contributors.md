@@ -31,7 +31,7 @@
 - [Ashish Namdeo](https://github.com/ashishnamdeo16)
 - [Kevin vataliya]
 - [Piyush Pritam Sethi](https://github.com/piyush37-6)
-- [Krishna] (https://github.com/Krishnaa-Kumar)
+- [Krishna] (https://github.com/Krishnaa-Kumar/)
 - [Aryan-Londhe](https://github.com/Aryan-Londhe)
 - [Amir Qafari] (github.com/qafariamirhossein)
 - [JairHan](https://github.com/JairHan)
@@ -40,6 +40,7 @@
 - [Viswa Yadeedya](https://github.com/viswayadeedya)
 - [sysrecall](https://github.com/sysrecall)
 - [Robert] (https://github.com/robert-lukowski)
+- [Krish]
 - [zhj](https://github.com/ajajaj238)
 - [Heidy Gallardo](https://github.com/heidygallardo)
 - [Prajwal Hulle](https://github.com/prajwal-2509)
